@@ -1,0 +1,8 @@
+[
+  {
+    "remote": "insurgent-16",
+    "repository": "device_sowhat_camon20pro",
+    "target_path": "device/sowhat/camon20pro",
+    "branch": "android-8.1"
+  }
+]
