@@ -7,6 +7,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),CAMON20Pro)
+ifeq ($(TARGET_DEVICE),camon20pro)
 include $(call all-subdir-makefiles,$(LOCAL_PATH))
 endif

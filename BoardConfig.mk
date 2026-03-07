@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/camon20/CAMON20Pro
+DEVICE_PATH := device/camon20/camon20pro
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -18,7 +18,7 @@ TARGET_CPU_ABI2 := armeabi
 TARGET_CPU_VARIANT := generic
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := CAMON20Pro
+TARGET_OTA_ASSERT_DEVICE := camon20pro
 
 # File systems
 BOARD_HAS_LARGE_FILESYSTEM := true
@@ -43,8 +43,8 @@ BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
 BOARD_KERNEL_IMAGE_NAME := zImage-dtb
 TARGET_KERNEL_ARCH := arm
 TARGET_KERNEL_HEADER_ARCH := arm
-TARGET_KERNEL_SOURCE := kernel/camon20/CAMON20Pro
-TARGET_KERNEL_CONFIG := CAMON20Pro_defconfig
+TARGET_KERNEL_SOURCE := kernel/camon20/camon20pro
+TARGET_KERNEL_CONFIG := camon20pro_defconfig
 
 # Platform
 TARGET_BOARD_PLATFORM := mt6580

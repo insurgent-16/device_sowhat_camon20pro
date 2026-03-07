@@ -5,6 +5,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-add_lunch_combo omni_CAMON20 Pro-user
-add_lunch_combo omni_CAMON20 Pro-userdebug
-add_lunch_combo omni_CAMON20 Pro-eng
+add_lunch_combo omni_camon20pro-user
+add_lunch_combo omni_camon20pro-userdebug
+add_lunch_combo omni_camon20pro-eng
