@@ -5,4 +5,4 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := device/camon20/CAMON20 Pro
+LOCAL_PATH := device/camon20/CAMON20Pro

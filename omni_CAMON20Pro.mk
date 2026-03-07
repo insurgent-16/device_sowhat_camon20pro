@@ -11,15 +11,15 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/languages_full.mk)
 
 # Inherit from CAMON20 Pro device
-$(call inherit-product, device/camon20/CAMON20 Pro/device.mk)
+$(call inherit-product, device/camon20/CAMON20Pro/device.mk)
 
 # Inherit some common Omni stuff.
 $(call inherit-product, vendor/omni/config/common.mk)
 $(call inherit-product, vendor/omni/config/gsm.mk)
 
 # Device identifier. This must come after all inclusions
-PRODUCT_DEVICE := CAMON20 Pro
-PRODUCT_NAME := omni_CAMON20 Pro
-PRODUCT_BRAND := CAMON20 Pro
-PRODUCT_MODEL := CAMON20 Pro
+PRODUCT_DEVICE := CAMON20Pro
+PRODUCT_NAME := omni_CAMON20Pro
+PRODUCT_BRAND := CAMON20Pro
+PRODUCT_MODEL := CAMON20Pro
 PRODUCT_MANUFACTURER := camon20

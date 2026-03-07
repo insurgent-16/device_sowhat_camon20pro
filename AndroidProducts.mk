@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_CAMON20 Pro.mk
+    $(LOCAL_DIR)/omni_CAMON20Pro.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_CAMON20 Pro-user \
-    omni_CAMON20 Pro-userdebug \
-    omni_CAMON20 Pro-eng
+    omni_CAMON20Pro-user \
+    omni_CAMON20Pro-userdebug \
+    omni_CAMON20Pro-eng
